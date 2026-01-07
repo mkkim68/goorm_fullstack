@@ -1,0 +1,31 @@
+p {
+  background-color: cornsilk;
+  padding: 20px;
+  border-radius: 10px;
+  border: 1px solid black;
+}
+body {
+  background-color: aliceblue;
+}
+#container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+#container > div {
+  width: 300px;
+}
+
+ul {
+  display: flex;
+  flex-direction: column;
+  justify-content: start;
+  align-items: start;
+  padding: 0;
+}
+
+h3 {
+  text-decoration: underline;
+  color: rgb(73, 169, 216);
+}

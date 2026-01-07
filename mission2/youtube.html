@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <style>
+    /*노트북 & 태블릿 가로 : 1024px-1279px*/
+    @media all and (min-width: 1024px) {
+      iframe {
+        width: 1000px;
+        height: 600px;
+      }
+      p {
+        color: red;
+      }
+    }
+
+    /*태블릿 가로 : 769px-1023px*/
+    @media all and (min-width: 480px) and (max-width: 1023px) {
+      iframe {
+        width: 500px;
+        height: 300px;
+      }
+      p {
+        color: blue;
+      }
+    }
+
+    /*모바일 : -479px*/
+    @media all and (max-width: 479px) {
+      iframe {
+        width: 300px;
+        height: 200px;
+      }
+      p {
+        color: green;
+      }
+    }
+  </style>
+  <body>
+    <iframe
+      src="https://www.youtube.com/embed/wkIfDqkt4vc?si=O5JlTCfZGe8H7BlO"
+      title="YouTube video player"
+      frameborder="0"
+      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+      referrerpolicy="strict-origin-when-cross-origin"
+      allowfullscreen
+    ></iframe>
+    <p>라흐마니노프 프렐류드 Op.23 No.5</p>
+  </body>
+</html>
