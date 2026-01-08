@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <input id="name" type="text" placeholder="name" value="" />
+    <input id="age" type="number" placeholder="age" value="" />
+    <button>입력</button>
+    <p>평균값: <span></span></p>
+    <h3>목록</h3>
+    <ul></ul>
+
+    <script>
+      const name = document.getElementById("name");
+      const age = document.getElementById("age");
+
+      const ul = document.querySelector("ul");
+      const span = document.querySelector("span");
+      const button = document.querySelector("button");
+
+      let names = [];
+      let ages = [];
+
+      const handleSubmit = () => {
+        names.push(name.value);
+        ages.push(age.value);
+
+        const li = document.createElement("li");
+        const name_p = document.createElement("p");
+        const age_p = document.createElement("p");
+
+        name_p.innerText = `이름: ${name.value}`;
+        age_p.innerText = `나이: ${age.value}`;
+
+        li.appendChild(name_p);
+        li.appendChild(age_p);
+        ul.appendChild(li);
+
+        let total = 0;
+        ages.map((v) => (total += Number(v)));
+        const avg = total / ages.length;
+
+        span.innerText = avg;
+      };
+
+      button.addEventListener("click", handleSubmit);
+    </script>
+  </body>
+</html>
